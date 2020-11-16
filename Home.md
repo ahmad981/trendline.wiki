@@ -3,25 +3,25 @@
 **Trendline Setup:**
 
 Install  followings:     
-1. Node
-1. Mysql
+* Node
+* Mysql
      
 
 
-2. install dependencies from packages using the following commands
+1. . install dependencies from packages using the following commands
 `npm install`
-3. Create database in mysql trendline
-4. Create database trend_test for testing purpose
-5. Install nodemon globally by npm using following commands:
+2. . Create database in mysql trendline
+3. . Create database trend_test for testing purpose
+4. . Install nodemon globally by npm using following commands:
     `npm install -g nodemon`
-6. Coding Style:
+5. . Coding Style:
     1. airbnb
     a. > tslint configuration file is included in project (.tslintrc & .prettierrc).
-7. Logging:
+6. . Logging6:
     `Devlogger is used`
-8. Validation
+7. . Validation
     `Joi is used`
-9. Apis endpoints:
+8. . Apis endpoints:
     `Postman collection is attached`.
 
 
