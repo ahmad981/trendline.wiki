@@ -14,14 +14,16 @@ Install  followings:
 3. . Create database trend_test for testing purpose
 4. . Install nodemon globally by npm using following commands:
     `npm install -g nodemon`
-5. . Coding Style:
+5. . test run command
+`npm run test`
+6. . Coding Style:
     1. airbnb
     a. > tslint configuration file is included in project (.tslintrc & .prettierrc).
-6. . Logging6:
+7. . Logging6:
     `Devlogger is used`
-7. . Validation
+8. . Validation
     `Joi is used`
-8. . Apis endpoints:
+9. . Apis endpoints:
     `Postman collection is attached`.
 
 
